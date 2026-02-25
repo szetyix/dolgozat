@@ -2,13 +2,13 @@
 
 function calcArea(radius) {
     if(typeof radius !== 'number') {
-        throw new Error('Invalid radius. Only numbers are allowed.');
+        throw new Error('Hiba');
     }
     if(radius <= 0) {
-        throw new Error('Invalid radius. Only positive numbers are allowed.');
+        throw new Error('Hiba');
     }
     if(radius > 10000000) {
-        throw new Error('Invalid radius. Only numbers less than 10000000 are allowed.');
+        throw new Error('Hiba');
     }
     return Math.PI * radius * radius;
 }
